@@ -42,7 +42,7 @@ export default function ProcessSection() {
             <span className="text-gradient">Up and Running</span>
           </h2>
           <p className="text-sm sm:text-base text-muted-text mt-4 leading-relaxed">
-            Restoring your home's temperature should be simple and stress-free. Here's what you can expect when working with Premier.
+            Restoring your home&apos;s temperature should be simple and stress-free. Here&apos;s what you can expect when working with Premier.
           </p>
         </div>
 

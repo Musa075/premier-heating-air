@@ -1,6 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import { MapPin, Phone, ShieldCheck, Check, Clock } from "lucide-react";
+import { MapPin, Phone } from "lucide-react";
 import ServiceAreasHero from "@/components/service-areas/ServiceAreasHero";
 
 export const metadata = {

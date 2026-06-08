@@ -68,7 +68,7 @@ export default function FinancingHero() {
           transition={{ duration: 0.7, delay: 0.25 }}
           className="mt-6 text-sm sm:text-base md:text-lg text-muted-text max-w-2xl mx-auto leading-relaxed"
         >
-          Upgrading your heating and air system doesn't have to strain your savings. We offer flexible credit applications and help you secure all eligible state and federal rebates.
+          Upgrading your heating and air system doesn&apos;t have to strain your savings. We offer flexible credit applications and help you secure all eligible state and federal rebates.
         </motion.p>
 
         {/* Stats Row */}

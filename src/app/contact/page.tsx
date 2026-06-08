@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { Phone, Mail, MapPin, Clock, Calendar, CheckCircle2, AlertCircle, ShieldCheck } from "lucide-react";
+import { Phone, MapPin, Clock, Calendar, CheckCircle2, AlertCircle, ShieldCheck } from "lucide-react";
 import ContactHero from "@/components/contact/ContactHero";
 
 interface FormInputs {
@@ -26,7 +26,6 @@ export default function ContactPage() {
     const phone = formData.get("phone") as string;
     const email = formData.get("email") as string;
     const subject = formData.get("subject") as string;
-    const message = formData.get("message") as string;
 
     const newErrors: Partial<FormInputs> = {};
 

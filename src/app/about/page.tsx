@@ -1,5 +1,5 @@
 import React from "react";
-import { Star, ShieldCheck, Heart, Award, Users, MapPin } from "lucide-react";
+import { ShieldCheck, Heart, Award, Users, MapPin } from "lucide-react";
 import AboutHero from "@/components/about/AboutHero";
 
 export const metadata = {
@@ -72,7 +72,7 @@ export default function AboutPage() {
             </div>
             <h3 className="font-heading font-extrabold text-lg text-white mb-2">Customer First</h3>
             <p className="text-xs sm:text-sm text-muted-text leading-relaxed">
-              We listen, explain all repair routes clearly, and never push products you don't actually need.
+              We listen, explain all repair routes clearly, and never push products you don&apos;t actually need.
             </p>
           </div>
 

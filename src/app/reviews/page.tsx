@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { Star, ShieldCheck, Quote, CheckCircle2, User, AlertCircle } from "lucide-react";
+import { Star, ShieldCheck, Quote, CheckCircle2, AlertCircle } from "lucide-react";
 import ReviewsHero from "@/components/reviews/ReviewsHero";
 
 const initialReviews = [
@@ -123,7 +123,7 @@ export default function ReviewsPage() {
                     </div>
 
                     <p className="text-xs sm:text-sm text-white leading-relaxed italic mb-6">
-                      "{rev.text}"
+                      &ldquo;{rev.text}&rdquo;
                     </p>
                   </div>
 

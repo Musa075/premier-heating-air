@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 // Using clean custom validation to ensure zero dependency friction and keep component lean
-import { Phone, Mail, MapPin, Clock, Calendar, CheckCircle2, AlertCircle } from "lucide-react";
+import { Phone, MapPin, Clock, Calendar, CheckCircle2, AlertCircle } from "lucide-react";
 
 interface FormInputs {
   name: string;
@@ -37,7 +37,6 @@ export default function FinalConversion() {
     const phone = formData.get("phone") as string;
     const email = formData.get("email") as string;
     const service = formData.get("service") as string;
-    const message = formData.get("message") as string;
 
     const newErrors: Partial<FormInputs> = {};
 

@@ -118,7 +118,7 @@ export default function ReviewsSection() {
                     </div>
 
                     <p className="text-sm sm:text-base text-white leading-relaxed italic mb-8">
-                      "{reviews[currentIndex].text}"
+                      &ldquo;{reviews[currentIndex].text}&rdquo;
                     </p>
                   </div>
 

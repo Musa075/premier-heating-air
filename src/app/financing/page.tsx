@@ -1,6 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import { BadgeDollarSign, Check, Phone, ShieldCheck, Sparkles, Receipt } from "lucide-react";
+import { BadgeDollarSign, Check, Phone, Sparkles, Receipt } from "lucide-react";
 import FinancingHero from "@/components/financing/FinancingHero";
 
 export const metadata = {

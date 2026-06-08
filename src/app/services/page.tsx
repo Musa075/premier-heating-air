@@ -60,7 +60,7 @@ export default function ServicesPage() {
 
         {/* Service Categories Loop */}
         <div className="flex flex-col gap-16 pt-10 md:pt-20">
-          {serviceGroups.map((group, idx) => (
+          {serviceGroups.map((group) => (
             <div key={group.title} className="flex flex-col text-left">
               <div className="border-b border-white/5 pb-4 mb-8">
                 <h2 className="font-heading font-extrabold text-2xl sm:text-3xl text-white">

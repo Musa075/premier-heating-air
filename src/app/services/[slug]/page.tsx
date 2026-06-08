@@ -1,7 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Wrench, Phone, Calendar, ArrowLeft, ShieldCheck, Check, Clock, HelpCircle } from "lucide-react";
+import { Wrench, Phone, ShieldCheck, Check, Clock, HelpCircle } from "lucide-react";
 import ServiceHero from "@/components/services/ServiceHero";
 
 interface ServiceData {
